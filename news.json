@@ -1,1 +1,106 @@
-[]
+[
+  {
+    "id": "test-001",
+    "date": "2026-12-18",
+    "category": "ai",
+    "title_zh": "【测试】人工智能与设计工具示例",
+    "title_en": "[TEST] AI and Design Tools Sample",
+    "summary_zh": "这是用于测试 NEWS 模块的示例资讯，并非真实新闻。",
+    "summary_en": "This is a sample story for testing the NEWS module. It is not real news.",
+    "content_zh": "第一段：这条测试资讯用于检查新闻卡片、分类标签和详情弹窗的显示效果。\n\n第二段：内容仅用于功能测试，正式发布前请删除或替换。",
+    "content_en": "Paragraph 1: This test story checks the news card, category label and detail modal.\n\nParagraph 2: This content is for testing only. Remove or replace it before publishing.",
+    "source": "测试来源（示例） / Test Source (Sample)",
+    "url": "https://example.com/"
+  },
+  {
+    "id": "test-002",
+    "date": "2026-12-17",
+    "category": "frontier",
+    "title_zh": "【测试】前沿科技观察示例",
+    "title_en": "[TEST] Frontier Tech Sample",
+    "summary_zh": "用于测试前沿科技分类筛选、日期排序与原文链接。",
+    "summary_en": "Used to test the frontier tech filter, date sorting and original link.",
+    "content_zh": "第一段：这是前沿科技分类的第二条测试记录，用于验证分类标签显示。\n\n第二段：点击“阅读原文”应在新窗口打开示例网站。",
+    "content_en": "Paragraph 1: This is a frontier tech test entry for checking the category label.\n\nParagraph 2: The original link should open the example website in a new tab.",
+    "source": "测试来源（示例） / Test Source (Sample)",
+    "url": "https://example.com/"
+  },
+  {
+    "id": "test-003",
+    "date": "2026-12-16",
+    "category": "internet",
+    "title_zh": "【测试】互联网产业资讯示例",
+    "title_en": "[TEST] Internet Industry Sample",
+    "summary_zh": "用于测试互联网产业分类的卡片与详情内容。",
+    "summary_en": "Used to test the internet industry card and detail content.",
+    "content_zh": "第一段：这条测试资讯属于互联网产业分类。\n\n第二段：它仅用于确认筛选按钮和弹窗正文能够正常切换。",
+    "content_en": "Paragraph 1: This test entry belongs to the internet industry category.\n\nParagraph 2: It only verifies that the filter button and modal content switch correctly.",
+    "source": "测试来源（示例） / Test Source (Sample)",
+    "url": "https://example.com/"
+  },
+  {
+    "id": "test-004",
+    "date": "2026-12-15",
+    "category": "environment",
+    "title_zh": "【测试】环境设计与建筑设计分类资讯示例",
+    "title_en": "[TEST] Environment and Architectural Design Sample",
+    "summary_zh": "用于测试较长分类名称在卡片和弹窗中的换行与布局。",
+    "summary_en": "Used to test wrapping and layout for the longer category name in cards and the modal.",
+    "content_zh": "第一段：这是一条较长的环境设计与建筑设计测试标题。\n\n第二段：请检查手机端和桌面端是否出现文字溢出或按钮错位。",
+    "content_en": "Paragraph 1: This is a longer environment and architectural design test title.\n\nParagraph 2: Check whether text overflows or buttons shift on mobile and desktop.",
+    "source": "测试来源（示例） / Test Source (Sample)",
+    "url": "https://example.com/"
+  },
+  {
+    "id": "test-005",
+    "date": "2026-12-14",
+    "category": "global",
+    "title_zh": "【测试】全球重大科技事件示例",
+    "title_en": "[TEST] Global Tech Event Sample",
+    "summary_zh": "用于测试全球重大科技事件分类。",
+    "summary_en": "Used to test the global major tech events category.",
+    "content_zh": "第一段：这条记录用于确认全球重大科技事件分类可以单独筛选。\n\n第二段：它不代表任何真实发生的新闻事件。",
+    "content_en": "Paragraph 1: This entry verifies that the global tech events category can be filtered separately.\n\nParagraph 2: It does not represent any real event.",
+    "source": "测试来源（示例） / Test Source (Sample)",
+    "url": "https://example.com/"
+  },
+  {
+    "id": "test-006",
+    "date": "2026-12-13",
+    "category": "ai",
+    "title_zh": "【测试】人工智能分类第二条示例",
+    "title_en": "[TEST] Second AI Category Sample",
+    "summary_zh": "用于测试同一分类下多条资讯的显示和计数。",
+    "summary_en": "Used to test multiple stories within one category and the story count.",
+    "content_zh": "第一段：人工智能分类下共有两条测试资讯。\n\n第二段：切换分类时应只显示当前分类的记录。",
+    "content_en": "Paragraph 1: There are two test stories in the AI category.\n\nParagraph 2: Switching categories should show only the records in the selected category.",
+    "source": "测试来源（示例） / Test Source (Sample)",
+    "url": "https://example.com/"
+  },
+  {
+    "id": "test-007",
+    "date": "2025-12-20",
+    "category": "environment",
+    "title_zh": "【测试】2025 年环境设计归档示例",
+    "title_en": "[TEST] 2025 Environment Archive Sample",
+    "summary_zh": "用于测试归档年份筛选：2025 年。",
+    "summary_en": "Used to test archive year filtering for 2025.",
+    "content_zh": "第一段：这条资讯的日期为 2025 年，用于验证年份归档功能。\n\n第二段：与 2026 年资讯一起显示时，应按日期从新到旧排序。",
+    "content_en": "Paragraph 1: This story is dated 2025 to verify the year archive filter.\n\nParagraph 2: When shown with 2026 stories, items should be sorted newest first.",
+    "source": "测试来源（示例） / Test Source (Sample)",
+    "url": "https://example.com/"
+  },
+  {
+    "id": "test-008",
+    "date": "2025-11-08",
+    "category": "frontier",
+    "title_zh": "【测试】2025 年前沿科技归档示例",
+    "title_en": "[TEST] 2025 Frontier Tech Archive Sample",
+    "summary_zh": "用于测试无原文链接时的卡片显示与年份筛选。",
+    "summary_en": "Used to test card display without an original link and the year filter.",
+    "content_zh": "第一段：这条测试资讯没有填写原文链接。\n\n第二段：卡片和详情弹窗中不应显示“阅读原文”按钮或链接。",
+    "content_en": "Paragraph 1: This test story has no original URL.\n\nParagraph 2: Neither the card nor the detail modal should show an original link.",
+    "source": "测试来源（示例） / Test Source (Sample)",
+    "url": ""
+  }
+]
