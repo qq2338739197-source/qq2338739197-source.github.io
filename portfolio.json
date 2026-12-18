@@ -1,1 +1,52 @@
-[]
+[
+  {
+    "id": "test-work-001",
+    "category": "drawing",
+    "date": "2026-12-01",
+    "title_zh": "【测试】绘画练习",
+    "title_en": "[TEST] Drawing Study",
+    "description_zh": "这是用于测试作品集动态卡片和详情弹窗的示例作品，并非真实作品。当前没有配图，卡片会显示占位文字。",
+    "description_en": "This is a sample work for testing dynamic portfolio cards and the detail modal. It is not a real artwork. With no cover image provided, the card displays placeholder text.",
+    "cover": ""
+  },
+  {
+    "id": "test-work-002",
+    "category": "environment",
+    "date": "2026-11-15",
+    "title_zh": "【测试】空间设计",
+    "title_en": "[TEST] Spatial Design",
+    "description_zh": "用于测试环境设计分类的卡片背景、分类标签、日期显示和中英文切换。",
+    "description_en": "Used to test the environment category card background, category label, date display and language switching.",
+    "cover": ""
+  },
+  {
+    "id": "test-work-003",
+    "category": "graphic",
+    "date": "2026-10-20",
+    "title_zh": "【测试】平面构成",
+    "title_en": "[TEST] Graphic Composition",
+    "description_zh": "用于测试平面设计分类的动态生成和作品详情弹窗内容。",
+    "description_en": "Used to test dynamic generation for the graphic design category and the work detail modal content.",
+    "cover": ""
+  },
+  {
+    "id": "test-work-004",
+    "category": "modeling",
+    "date": "2026-09-10",
+    "title_zh": "【测试】3D 建模",
+    "title_en": "[TEST] 3D Modeling",
+    "description_zh": "用于测试 3D 建模分类的卡片显示和弹窗在无图片时的占位效果。",
+    "description_en": "Used to test the 3D modeling category card and the modal placeholder when no image is available.",
+    "cover": ""
+  },
+  {
+    "id": "test-work-005",
+    "category": "tech",
+    "date": "2026-08-05",
+    "title_zh": "【测试】技术项目",
+    "title_en": "[TEST] Tech Project",
+    "description_zh": "这是技术项目分类的测试作品。正式发布前请将这些测试数据替换为真实作品，或在 images 根目录补充图片后填写 cover 路径。",
+    "description_en": "This is a test entry for the tech project category. Before publishing, replace these test items with real works, or add images to the images root directory and fill in the cover path.",
+    "cover": ""
+  }
+]
