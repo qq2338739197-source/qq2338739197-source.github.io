@@ -119,33 +119,44 @@
     <section id="news" class="section news-section">
       <div class="section-heading">
         <div>
-          <p class="eyebrow">03 / DAILY DISCOVERY</p>
-          <h2 data-zh="设计与科技新闻" data-en="DESIGN & TECH NEWS">
-            设计与科技新闻
+          <p class="eyebrow">03 / NEWS OBSERVATION</p>
+          <h2 data-zh="设计与科技资讯观察" data-en="DESIGN & TECH OBSERVER">
+            设计与科技资讯观察
           </h2>
         </div>
-        <span class="count">ART × AI × TECH</span>
+        <span class="count">AI × TECH × DESIGN</span>
       </div>
 
       <p class="news-intro"
-         data-zh="关注 AI 工具、创意设计与全球科技动态。新闻经审核后才会在这里公开。"
-         data-en="Discover AI tools, creative design and global tech. Stories appear here after review.">
-        关注 AI 工具、创意设计与全球科技动态。新闻经审核后才会在这里公开。
+         data-zh="精选人工智能、前沿科技、互联网产业、环境设计与建筑设计、全球重大科技事件。人工筛选，每周更新。"
+         data-en="Selected stories on AI, frontier tech, the internet industry, environmental and architectural design, and major global tech events. Hand-picked and updated weekly.">
+        精选人工智能、前沿科技、互联网产业、环境设计与建筑设计、全球重大科技事件。人工筛选，每周更新。
       </p>
+      <div id="newsToolbar" class="news-toolbar" hidden>
+        <div id="newsCategoryFilters" class="news-filters" role="group"></div>
+        <label id="newsYearWrap" class="news-year-filter">
+          <span data-zh="归档年份" data-en="Archive year">归档年份</span>
+          <select id="newsYearFilter"></select>
+        </label>
+      </div>
       <div id="newsList" class="news-list">
         <article class="news-card">
-          <p class="tag">WELCOME / 欢迎</p>
-          <h3 data-zh="你的每日灵感站正在搭建中"
-              data-en="Your daily inspiration hub is coming soon">
-            你的每日灵感站正在搭建中
+          <p class="tag">NEWS / 资讯</p>
+          <h3 data-zh="精选资讯正在整理中"
+              data-en="Curated stories are on the way">
+            精选资讯正在整理中
           </h3>
-          <p data-zh="完成新闻自动收集与审核工作流后，审核通过的新闻会显示在这里。"
-             data-en="Approved stories will appear here after the news collection and review workflow is configured.">
-            完成新闻自动收集与审核工作流后，审核通过的新闻会显示在这里。
+          <p data-zh="每周人工筛选人工智能、前沿科技、互联网产业、环境设计与建筑设计及全球重大科技事件，审核后发布。"
+             data-en="Hand-picked stories on AI, frontier tech, the internet industry, environmental and architectural design, and major global tech events—published after review.">
+            每周人工筛选人工智能、前沿科技、互联网产业、环境设计与建筑设计及全球重大科技事件，审核后发布。
           </p>
         </article>
       </div>
-      <p id="newsStatus" class="note"></p>
+      <div id="newsArchiveFooter" class="news-archive-footer" hidden>
+        <p id="newsCount" class="news-count"></p>
+        <button id="newsLoadMore" class="news-load-more" type="button"></button>
+      </div>
+      <p id="newsStatus" class="note" role="status" aria-live="polite"></p>
     </section>
 
     <section id="contact" class="contact">
@@ -174,6 +185,21 @@
       <h3 id="workModalTitle"></h3>
       <p id="workModalDate" class="work-date"></p>
       <p id="workModalDesc"></p>
+    </div>
+  </dialog>
+
+  <dialog id="newsModal" class="news-modal" aria-labelledby="newsModalTitle" aria-describedby="newsModalSummary">
+    <button id="newsModalClose" class="news-modal-close" type="button" aria-label="关闭 / Close">×</button>
+    <div class="news-modal-body">
+      <div class="news-modal-meta">
+        <p id="newsModalCategory" class="tag"></p>
+        <time id="newsModalDate" class="news-date" hidden></time>
+      </div>
+      <h3 id="newsModalTitle"></h3>
+      <p id="newsModalSummary" class="news-modal-summary" hidden></p>
+      <div id="newsModalContent" class="news-modal-content" hidden></div>
+      <p id="newsModalSource" class="news-modal-source" hidden></p>
+      <a id="newsModalLink" class="news-link news-modal-link" target="_blank" rel="noopener noreferrer" hidden></a>
     </div>
   </dialog>
 
